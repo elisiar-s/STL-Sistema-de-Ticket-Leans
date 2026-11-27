@@ -21,7 +21,7 @@ UAT com aprovação superior a 75% e feedback fundamentado; adesão mínima de 9
 Artefatos produzidos em PDF com ReportLab; imagens PNG são renderizações dos PDFs. O roadmap está em PDF, não em uma plataforma colaborativa. Para cumprir a exigência de links, publicar os artefatos em ferramenta acessível e inserir os endereços abaixo; se necessário, reproduzir o roadmap em Notion, Trello ou similar.
 
 - Artefatos: disponíveis nas pastas deste repositório após publicação pública.
-- Link do roadmap no GitHub Projects: **pendente de criação e publicação** (a integração atual não permite criar GitHub Projects).
+- Link do roadmap no GitHub Projects: [STL — Roadmap do Produto](https://github.com/users/elisiar-s/projects/4/views/1) (link fornecido pelo autor; acessibilidade pública e configuração ainda não verificadas).
 - Cartões preparatórios no GitHub Issues: [Fase 1 — MVP](https://github.com/elisiar-s/STL-Sistema-de-Ticket-Leans/issues/1) · [Fase 2 — Expansão](https://github.com/elisiar-s/STL-Sistema-de-Ticket-Leans/issues/2) · [Fase 3 — Automação](https://github.com/elisiar-s/STL-Sistema-de-Ticket-Leans/issues/3).
 - Vídeo pitch no YouTube: https://youtu.be/9RosERwzH7M (link fornecido pelo autor; duração e acesso não verificados)
 
